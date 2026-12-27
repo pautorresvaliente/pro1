@@ -20,8 +20,8 @@ void dimensions_minimes(char c, const Rectangle& r, int& fils, int& cols) {
         }
     }
 
-    fils = imax - imin + 1;
-    cols = jmax - jmin + 1;
+    fils = imax - imin;
+    cols = jmax - jmin;
 }
 
 int main() {
